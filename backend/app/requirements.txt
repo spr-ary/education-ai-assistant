@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sentence-transformers 
+transformers 
+torch 
+faiss-cpu 
+langchain 
+langchain-text-splitters
+PyPDF2 
+numpy
+python-multipart
